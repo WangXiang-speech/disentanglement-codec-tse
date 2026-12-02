@@ -5,51 +5,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Speech samples for a study of semantic and acoustic codec tokens in target speaker extraction.">
   <title>What Makes Codec Tokens Effective for Target Speaker Extraction? A Semantic-Acoustic Disentanglement Perspective</title>
-  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="site.css?v=classic">
   <script defer src="samples.js"></script>
   <script defer src="listening.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#paper">Skip to paper</a>
-  <header class="masthead">
-    <div class="container masthead-inner">
-      <a class="wordmark" href="#paper">
-        <span class="signal-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
-        Codec TSE
-      </a>
-      <nav aria-label="Page sections">
-        <a href="#framework">Framework</a>
-        <a href="#abstract-title">Abstract</a>
-        <a href="#samples">Speech samples</a>
-      </nav>
-    </div>
-  </header>
-  <main id="paper" class="container">
+  <main id="paper">
     <header class="paper-header">
-      <h1>What Makes Codec Tokens Effective for Target Speaker Extraction? <span class="subtitle">A Semantic-Acoustic Disentanglement Perspective</span></h1>
-      <div class="byline">
-        <h2 class="byline-title">Authors</h2>
-        <p class="authors">Wang Xiang<sup>a,b</sup>, Bang Zeng<sup>c</sup>, <a href="https://scholar.google.com/citations?user=zp2Kz44AAAAJ">Ming Li</a><sup>b,a,*</sup></p>
-        <p class="affiliations">
-          <sup>a</sup> School of Artificial Intelligence, Wuhan University, Wuhan, China<br>
-          <sup>b</sup> School of Artificial Intelligence, The Chinese University of Hong Kong, Shenzhen, China<br>
-          <sup>c</sup> School of Computer Science, Wuhan University, Wuhan, China
-        </p>
-        <p class="correspondence">* Corresponding author</p>
-      </div>
+      <h1>What Makes Codec Tokens Effective for Target Speaker Extraction? <span>A Semantic-Acoustic Disentanglement Perspective</span></h1>
+      <p class="authors">Wang Xiang<sup>a,b</sup>, Bang Zeng<sup>c</sup>, <a href="https://scholar.google.com/citations?user=zp2Kz44AAAAJ">Ming Li</a><sup>b,a,*</sup></p>
+      <p class="affiliations">
+        <sup>a</sup> School of Artificial Intelligence, Wuhan University, Wuhan, China<br>
+        <sup>b</sup> School of Artificial Intelligence, The Chinese University of Hong Kong, Shenzhen, China<br>
+        <sup>c</sup> School of Computer Science, Wuhan University, Wuhan, China
+      </p>
+      <p class="correspondence">* Corresponding author</p>
     </header>
 
-    <section id="framework" class="framework-section" aria-labelledby="framework-title">
-      <div class="section-heading">
-        <h2 id="framework-title">Model framework</h2>
-        <a class="figure-link full-size" href="framework.png">View full size <span aria-hidden="true">↗</span></a>
-      </div>
-      <figure>
-        <a class="figure-link diagram" href="framework.png" aria-label="View full-size framework diagram">
-          <img id="model-figure" src="framework.png" width="1500" height="926" alt="The discriminative extractor supplies target semantics. The acoustic language model predicts coarse tokens and a semantic-conditioned refiner recovers the full acoustic embedding for DualCodec reconstruction.">
-        </a>
-      </figure>
-    </section>
+    <figure id="framework">
+      <a href="framework.png" aria-label="View full-size framework diagram">
+        <img id="model-figure" src="framework.png" width="1500" height="926" alt="The discriminative extractor supplies target semantics. The acoustic language model predicts coarse tokens and a semantic-conditioned refiner recovers the full acoustic embedding for DualCodec reconstruction.">
+      </a>
+    </figure>
 
     <section class="abstract-section" aria-labelledby="abstract-title">
       <h2 id="abstract-title">Abstract</h2>
@@ -58,8 +36,6 @@
 
     <section id="samples" aria-labelledby="samples-title">
       <h2 id="samples-title">Speech Samples</h2>
-      <p class="sample-intro">Six examples from the Libri2Mix clean test set, selected using NISQA. Compare the discriminative branch output with the final output of Ours-Specialized for the same mixture and enrollment utterance.</p>
-      <p class="plot-note">Select a spectrogram to enlarge it. All plots use the same frequency range (0–8 kHz) and level scale (−90 to 0 dBFS). The enrollment recording is shown on its own time axis.</p>
       <noscript><p>Enable JavaScript to load the audio players.</p></noscript>
       <div class="table-scroll" tabindex="0" role="region" aria-label="Five-track speech comparison">
         <table role="table">
