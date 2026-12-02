@@ -77,11 +77,6 @@ audio { width: 100%; }
       <p>Target speaker extraction (TSE) aims to recover a target speaker’s speech from a speech mixture using an enrollment utterance. Recent codec-based generative approaches formulate TSE as conditional speech token generation and achieve promising perceptual quality. However, most existing systems rely on unified codec tokens that entangle linguistic content, speaker characteristics, and acoustic details, forcing a single model to jointly handle target selection, content semantic, and acoustic reconstruction. In this paper, we investigate whether disentangled semantic–acoustic codec representations are better suited to TSE. We first show that simply replacing unified codec tokens with semantic-acoustic tokens is insufficient and can even degrade performance when both remain handled by a unified generative model. Motivated by this observation, we propose a task-aware discriminative–generative framework, where a discriminative branch extracts target-related semantic information, while a generative branch predicts coarse acoustic tokens and refines them under semantic guidance. This specialization separates what is said from how it sounds while coordinating both factors in a factorized codec space. Experiments on Libri2Mix show that our method reduces dWER from 0.388 to 0.118 compared with a LauraTSE baseline that jointly models both DualCodec streams, while maintaining competitive perceptual quality and speaker consistency. Ablation studies confirm that the gains arise from task-aware semantic–acoustic modeling rather than representation disentanglement alone.</p>
     </section>
 
-    <section aria-labelledby="links-title">
-      <h2 id="links-title">Links</h2>
-      <p><a href="https://arxiv.org/abs/2610.16858">Paper on arXiv</a></p>
-    </section>
-
     <section id="samples" aria-labelledby="samples-title">
       <h2 id="samples-title">Speech Samples</h2>
       <p id="sample-status">Audio samples will be added here.</p>
@@ -90,8 +85,8 @@ audio { width: 100%; }
           <thead>
             <tr>
               <th scope="col" data-role="mixture">Mixture input</th>
-              <th scope="col" data-role="enrollment">Speaker reference</th>
-              <th scope="col" data-role="discriminative">Discriminative branch</th>
+              <th scope="col" data-role="enrollment">Enrollment</th>
+              <th scope="col" data-role="discriminative">Discriminative branch output</th>
               <th scope="col" data-role="generated">Final generative output</th>
               <th scope="col" data-role="clean">Clean target</th>
             </tr>
