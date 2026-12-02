@@ -31,6 +31,7 @@ table { width: 100%; min-width: 960px; border-collapse: collapse; table-layout: 
 .example-column { width: 5rem; }
 th, td { padding: 8px; text-align: left; vertical-align: middle; }
 thead th { border-bottom: 2px solid #ddd; text-align: center; vertical-align: bottom; }
+tbody th[scope="row"] { text-align: center; }
 tbody tr { border-bottom: 1px solid #ddd; }
 th { font-size: .875rem; }
 .track-media audio { display: block; width: 100%; margin-top: 6px; }
